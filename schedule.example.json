@@ -1,0 +1,7 @@
+{
+  "note": "Scheduled agents shown on the Agents 3D tab. This list only displays them. Create the real scheduled tasks in the Claude app.",
+  "agents": [
+    { "id": "morning-briefing", "name": "Morning briefing", "business": "Assistant", "cron": "30 8 * * *" },
+    { "id": "email-check", "name": "Afternoon email check", "business": "Assistant", "cron": "0 16 * * 1-5" }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "ai-business-assistant",
+  "version": "1.0.0",
+  "description": "A local business assistant for AI agents: tasks, daily briefings, a live agent screen and alerts.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "setup": "node setup.mjs",
+    "start": "node server.mjs --open",
+    "report": "node make-report.mjs"
+  },
+  "dependencies": { "three": "^0.170.0" }
+}

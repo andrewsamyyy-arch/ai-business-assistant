@@ -1,0 +1,38 @@
+{
+  "owner": "Your name",
+  "timezone": "America/New_York",
+  "about": "One or two lines about you and when you can work on these businesses.",
+  "port": 47821,
+  "calendarUrl": "https://calendar.google.com/calendar/r/week",
+  "businesses": [
+    {
+      "key": "Bakery",
+      "name": "Corner Street Bakery",
+      "prefix": "BAK",
+      "color": "#ff9a4d",
+      "folder": "",
+      "about": "Neighborhood bakery with online cake orders.",
+      "keywords": ["cake", "oven", "wholesale"]
+    },
+    {
+      "key": "Studio",
+      "name": "Bright Photo Studio",
+      "prefix": "STU",
+      "color": "#b98cff",
+      "folder": "",
+      "about": "Portrait and product photography for small brands.",
+      "keywords": ["photo", "shoot", "portfolio"]
+    },
+    {
+      "key": "App",
+      "name": "Booking App",
+      "prefix": "APP",
+      "color": "#4da3ff",
+      "folder": "",
+      "about": "A booking tool for local shops. Set folder to its code folder.",
+      "keywords": ["booking", "signup", "deploy"]
+    }
+  ],
+  "emailKeywords": ["invoice", "domain", "hosting", "payment", "renewal"],
+  "privateFiles": []
+}

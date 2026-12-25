@@ -1,0 +1,15 @@
+# Your private data. Never commit these.
+config.json
+tasks.json
+tasks.backup*.json
+schedule.json
+events*.jsonl
+briefings/
+report.html
+*.log
+*.xlsx
+*.csv
+.env
+.env.*
+
+node_modules/

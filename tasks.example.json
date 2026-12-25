@@ -1,0 +1,12 @@
+{
+  "note": "Sample tasks. setup.mjs turns dueInDays into a real due date in your own tasks.json.",
+  "tasks": [
+    { "id": "BAK-01", "business": "Bakery", "priority": "high", "dueInDays": 0, "status": "open", "focus": "now", "title": "Reply to the cafe asking for wholesale prices", "details": "They want 40 croissants a day. Send the price list and offer a tasting.", "why": "Could be the first steady wholesale customer." },
+    { "id": "BAK-02", "business": "Bakery", "priority": "medium", "dueInDays": 5, "status": "open", "focus": "next", "title": "Add holiday cakes to the order page", "details": "Three cakes with photos, prices and pickup dates.", "why": "Holiday orders start soon." },
+    { "id": "STU-01", "business": "Studio", "priority": "high", "dueInDays": 1, "status": "open", "focus": "now", "title": "Send the photo set to the candle brand", "details": "Export 12 final photos and send the download link.", "why": "The last invoice is paid on delivery." },
+    { "id": "STU-02", "business": "Studio", "priority": "low", "dueInDays": 20, "status": "open", "focus": "later", "title": "Refresh the portfolio page", "details": "Swap in the best 10 photos from this season.", "why": "Nice to have before new pitches." },
+    { "id": "APP-01", "business": "App", "priority": "high", "dueInDays": 3, "status": "open", "focus": "now", "title": "Fix the signup email that lands in spam", "details": "Check the SPF and DKIM records and send a test.", "why": "New users cannot finish signup." },
+    { "id": "APP-02", "business": "App", "priority": "medium", "dueInDays": 9, "status": "open", "focus": "next", "title": "Write a short getting started guide", "details": "One page with three screenshots.", "why": "Cuts down support questions." },
+    { "id": "BAK-00", "business": "Bakery", "priority": "medium", "dueInDays": -2, "status": "done", "focus": "now", "title": "Renew the bakery domain", "details": "Renewed for two years.", "why": "The site would have gone offline." }
+  ]
+}
